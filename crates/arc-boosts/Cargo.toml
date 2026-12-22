@@ -1,0 +1,10 @@
+[package]
+name = "arc-boosts"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+url.workspace = true
+uuid.workspace = true

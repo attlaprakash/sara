@@ -1,0 +1,13 @@
+[package]
+name = "arc-storage"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+arc-boosts = { path = "../arc-boosts" }
+arc-core = { path = "../arc-core" }
+arc-routing = { path = "../arc-routing" }
+serde.workspace = true
+serde_json.workspace = true
+uuid.workspace = true

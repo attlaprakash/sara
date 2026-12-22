@@ -1,0 +1,10 @@
+[package]
+name = "arc-routing"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+arc-core = { path = "../arc-core" }
+serde.workspace = true
+url.workspace = true
+uuid.workspace = true

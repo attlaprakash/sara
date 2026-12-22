@@ -1,0 +1,32 @@
+[package]
+name = "arc-app"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "sara"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+arc-adblock = { path = "../arc-adblock" }
+arc-boosts = { path = "../arc-boosts" }
+arc-core = { path = "../arc-core" }
+arc-engine = { path = "../arc-engine" }
+arc-routing = { path = "../arc-routing" }
+arc-storage = { path = "../arc-storage" }
+env_logger.workspace = true
+gpui-kit.workspace = true
+gpui-webview.workspace = true
+log.workspace = true
+parking_lot.workspace = true
+raw-window-handle = "0.6"
+serde_json.workspace = true
+uuid.workspace = true
+wry.workspace = true
+
+[target.'cfg(target_os = "windows")'.dependencies]
+windows.workspace = true
+
+[build-dependencies]
+embed-resource = "3"

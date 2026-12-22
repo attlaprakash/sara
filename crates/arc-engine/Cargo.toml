@@ -1,0 +1,16 @@
+[package]
+name = "arc-engine"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+arc-adblock = { path = "../arc-adblock" }
+arc-core = { path = "../arc-core" }
+log.workspace = true
+parking_lot.workspace = true
+wry.workspace = true
+
+[target.'cfg(target_os = "windows")'.dependencies]
+webview2-com.workspace = true
+windows.workspace = true
